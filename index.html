@@ -1,0 +1,1165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Angela Grigoryan — Creative Producer Case Study | Color Block Jam Playable Ad</title>
+<meta name="description" content="Creative Producer home task by Angela Grigoryan. Comprehensive playable ad analysis, Color Block Jam concept adaptation from Royal Match, and AI/LLM workflow." />
+<meta name="theme-color" content="#1f1145" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Angela Grigoryan — Creative Producer Case Study" />
+<meta property="og:description" content="From a chaotic temple to a golden city — a cinematic walkthrough of the Color Block Jam playable ad concept." />
+<meta property="og:image" content="assets/images/doc1/d1-01.jpg" />
+
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231f1145'/%3E%3Ccircle cx='50' cy='50' r='18' fill='%23ffb627'/%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+<!-- Bulletproof fixed gradient background (sits behind everything) -->
+<div class="page-bg" aria-hidden="true"></div>
+
+<!-- Progress + ambient layers -->
+<div class="progress" id="progress"></div>
+<div class="starfield"></div>
+<div class="cosmic-orb" style="width: 480px; height: 480px; background: radial-gradient(circle, #b13bff 0%, transparent 70%); top: 10%; left: -120px;"></div>
+<div class="cosmic-orb" style="width: 600px; height: 600px; background: radial-gradient(circle, #4be0ff 0%, transparent 70%); top: 50%; right: -200px;"></div>
+<div class="cosmic-orb" style="width: 720px; height: 720px; background: radial-gradient(circle, #ffb627 0%, transparent 70%); bottom: -240px; left: 30%;"></div>
+
+<!-- Falling decorative blocks (hero only) -->
+<div class="falling-blocks" id="falling-blocks"></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+    <div class="container nav-inner">
+        <a class="nav-brand" href="#top">
+            <span class="dot"></span>
+            <span>Angela Grigoryan</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#part1">Analytics</a></li>
+            <li><a href="#strategy">Strategy</a></li>
+            <li><a href="#design">Design</a></li>
+            <li><a href="#ai">AI / LLM</a></li>
+            <li><a href="#docs">Docs</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+    <div class="hero-temple"></div>
+    <div class="hero-vignette"></div>
+    <div class="container">
+        <div class="hero-eyebrow">CREATIVE PRODUCER &nbsp;·&nbsp; HOME TASK SUBMISSION</div>
+        <h1 class="hero-title">
+            From Chaos<br />
+            <span class="accent">To Order.</span>
+        </h1>
+        <p class="hero-subtitle">
+            A cinematic walkthrough of a playable ad case study — analysing two live creatives, then designing a Color Block Jam concept adapted from the proven Royal Match rescue hook. Built around two high-value segments: <em>Perfectionists</em> and <em>Silver Gamers&nbsp;55+</em>.
+        </p>
+        <div class="hero-meta">
+            <span>Color Block Jam</span>
+            <span>Royal Match Adaptation</span>
+            <span>UA &nbsp;/&nbsp; Playable Ads</span>
+            <span>Angela Grigoryan</span>
+        </div>
+    </div>
+    <div class="hero-cta">
+        <a class="btn btn-primary" href="#part1">Enter the Case Study <span class="arrow">→</span></a>
+        <a class="btn btn-ghost" href="#docs">Download Originals</a>
+    </div>
+    <div class="scroll-cue">SCROLL TO DESCEND</div>
+</header>
+
+<!-- ============ STATS ============ -->
+<section class="stats-strip" style="padding-top: 40px; padding-bottom: 40px;">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="reveal">
+                <div class="stat-num">02</div>
+                <div class="stat-label">Playables Analysed</div>
+            </div>
+            <div class="reveal delay-1">
+                <div class="stat-num">07</div>
+                <div class="stat-label">Block Layers</div>
+            </div>
+            <div class="reveal delay-2">
+                <div class="stat-num">05</div>
+                <div class="stat-label">Phases of Flow</div>
+            </div>
+            <div class="reveal delay-3">
+                <div class="stat-num">04</div>
+                <div class="stat-label">Primary Colours</div>
+            </div>
+            <div class="reveal delay-4">
+                <div class="stat-num">03</div>
+                <div class="stat-label">AI Tools Used</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ INTRO / METHODOLOGY ============ -->
+<section id="intro">
+    <div class="container">
+        <div class="section-head reveal">
+            <div class="section-eyebrow">Methodology</div>
+            <h2>The Thinking<br />Behind The Work.</h2>
+            <p class="lead">
+                For both analysis and concept work, I used a <strong>structural-functional creative analysis</strong> — breaking each ad down into its narrative hook, engagement flow, and conversion structure. The framework answers three questions that decide whether a creative drives high-LTV installs:
+            </p>
+        </div>
+
+        <div class="phases reveal delay-1">
+            <div class="phase">
+                <div class="ph-num">Question 01</div>
+                <h5>Comprehension</h5>
+                <p>How quickly does the user understand the game? If interactivity is delayed, the user assumes it’s a video and swipes away.</p>
+            </div>
+            <div class="phase">
+                <div class="ph-num">Question 02</div>
+                <h5>Engagement</h5>
+                <p>How deeply does the user engage? Are there micro-wins, dopamine loops, and a visible finish line that pulls the player to the end?</p>
+            </div>
+            <div class="phase">
+                <div class="ph-num">Question 03</div>
+                <h5>Conversion</h5>
+                <p>How effectively does engagement convert into installs? Does the end card resolve the tension and create urgency, or fizzle out?</p>
+            </div>
+        </div>
+
+        <div class="nav-cards" id="part-cards">
+            <a class="nav-card reveal" href="#part1">
+                <div class="num">01</div>
+                <div class="desc">Comprehensive analysis &amp; critique of two live playable ads — Tiki Solitaire and Klondike Adventures.</div>
+                <div class="name">Analysis &amp; Critique</div>
+                <div class="go">Open <span>↗</span></div>
+            </a>
+            <a class="nav-card reveal delay-1" href="#strategy">
+                <div class="num">02</div>
+                <div class="desc">Strategy &amp; rationale — adapting Royal Match’s rescue hook to Color Block Jam’s mechanics.</div>
+                <div class="name">Strategy &amp; Rationale</div>
+                <div class="go">Open <span>↗</span></div>
+            </a>
+            <a class="nav-card reveal delay-2" href="#design">
+                <div class="num">03</div>
+                <div class="desc">Full playable design document — flow, VFX, fail/success states, technical rules, asset list.</div>
+                <div class="name">Design Document</div>
+                <div class="go">Open <span>↗</span></div>
+            </a>
+            <a class="nav-card reveal delay-3" href="#ai">
+                <div class="num">04</div>
+                <div class="desc">How AI / LLMs were used across analysis, structuring, verification and visual prototyping.</div>
+                <div class="name">AI &amp; LLM Workflow</div>
+                <div class="go">Open <span>↗</span></div>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- ====================================================== -->
+<!-- ============ PART 1: ANALYSIS & CRITIQUE  ============ -->
+<!-- ====================================================== -->
+<section id="part1">
+    <div class="container">
+        <div class="section-head reveal">
+            <div class="section-eyebrow">Part 01 &nbsp;·&nbsp; Analysis</div>
+            <h2>Two Playables.<br />Two Funnels.</h2>
+            <p class="lead">
+                Analysed independently with Claude and Gemini as refining partners. The goal was to evaluate whether each ad attracts <strong>high-LTV players</strong> who keep the game on their phones — and to map exactly where the conversion funnel leaks.
+            </p>
+        </div>
+
+        <!-- ============ TIKI SOLITAIRE ============ -->
+        <article class="game-block reveal">
+            <header class="game-header">
+                <div>
+                    <div class="section-eyebrow" style="margin-bottom: 10px;">Link 01</div>
+                    <h3 class="game-name">Tiki Solitaire TriPeaks</h3>
+                    <div class="game-tags">
+                        <span class="tag">Card</span>
+                        <span class="tag">Solitaire</span>
+                        <span class="tag">~2&nbsp;MB</span>
+                        <span class="tag">AppLovin (MRAID)</span>
+                        <span class="tag">45s · 20 clicks</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="split">
+                <div>
+                    <h4>Mechanic at a glance</h4>
+                    <p>Two peaks of face-up / face-down cards on a castle backdrop. The player taps cards that are one number higher or lower than the active card. Bright tropical visuals, persistent <em>“Win your rival!”</em> banner, and a permanent <em>Play Now</em> button that stays on screen throughout gameplay.</p>
+                    <h4 style="margin-top: 24px;">Distribution</h4>
+                    <dl class="spec">
+                        <dt>Impression share</dt><dd>0.2% (Sensor Tower)</dd>
+                        <dt>Run duration</dt><dd>2 months, 4 days</dd>
+                        <dt>Auto-redirect</dt><dd>20s without touch → store</dd>
+                        <dt>End trigger</dt><dd>Cleared board → store</dd>
+                    </dl>
+                </div>
+                <div class="split-image">
+                    <img src="assets/images/part1/p1-01.jpg" alt="Tiki Solitaire TriPeaks — opening hook with castle backdrop" loading="lazy" />
+                </div>
+            </div>
+
+            <!-- KEY OBSERVATIONS -->
+            <h4 style="margin-top: 36px;">Key observations</h4>
+            <div class="problems" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
+                <div class="problem" style="background: linear-gradient(160deg, rgba(95, 215, 106, .04), transparent); border-color: var(--rule);">
+                    <h5>Visual Style</h5>
+                    <p style="font-size: 14px; color: var(--ink-soft);">Bright, tropical, casual-friendly — looks easy to play.</p>
+                </div>
+                <div class="problem" style="background: linear-gradient(160deg, rgba(95, 215, 106, .04), transparent); border-color: var(--rule);">
+                    <h5>Mascot</h5>
+                    <p style="font-size: 14px; color: var(--ink-soft);">Cartoon crocodile/lizard in tropical clothes appears at the end card.</p>
+                </div>
+                <div class="problem" style="background: linear-gradient(160deg, rgba(95, 215, 106, .04), transparent); border-color: var(--rule);">
+                    <h5>Dual CTA</h5>
+                    <p style="font-size: 14px; color: var(--ink-soft);">Persistent “Play Now” bottom-right + “Download” at end of game.</p>
+                </div>
+                <div class="problem" style="background: linear-gradient(160deg, rgba(95, 215, 106, .04), transparent); border-color: var(--rule);">
+                    <h5>Reward Feedback</h5>
+                    <p style="font-size: 14px; color: var(--ink-soft);">Animated “100000!!” pop-ups make winning feel exciting.</p>
+                </div>
+            </div>
+
+            <!-- SCENE BREAKDOWN -->
+            <h4 style="margin-top: 36px;">Scene breakdown</h4>
+            <div class="timeline">
+                <div class="tl-item">
+                    <div class="tl-time">0–2 sec</div>
+                    <p>Visual before the playable begins. Castle backdrop with lit torches, stone archway, colourful bunting flags. <strong>“Win your rival!”</strong> headline appears prominently. Two peaks of cards positioned left and right. <em>Play Now</em> persistent in bottom-right.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-time">2–4 sec</div>
+                    <p>Playable start. Onboarding tooltip appears: <em>“Clear your board to win!”</em> with a purple directional arrow pointing at the first playable card. The only instructional element in the entire playable.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-time">4–6 sec</div>
+                    <p>Player taps cards following ±1 rule. Cards removed one by one. First <strong>“100000!!”</strong> score pop-up after a successful combo. Active card visible at the bottom of each peak.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-time">6–10 sec</div>
+                    <p>Both peaks significantly reduced. New face-up cards continue revealing. Gameplay pace remains consistent — no difficulty increase or variation.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-time">10–24 sec</div>
+                    <p>Only a handful of cards remain. No visible fail state — the playable is designed for guaranteed success.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-time">24–40 sec</div>
+                    <p>Win moment. <strong>“GOOD GAME!”</strong> appears centre-screen. Animated hearts appear and applause is heard.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-time">40–46 sec</div>
+                    <p>End-card. Crocodile/lizard mascot appears centre-screen holding an Ace card. <em>“Keep playing Tiki Solitaire TriPeaks for FREE!”</em> A red <strong>DOWNLOAD</strong> button is displayed below. <em>Play Now</em> remains in the bottom-right and flashes.</p>
+                </div>
+            </div>
+
+            <!-- VISUAL EVIDENCE -->
+            <h4 style="margin-top: 36px;">Visual evidence</h4>
+            <div class="scene-strip">
+                <div class="scene">
+                    <img src="assets/images/part1/p1-05.jpg" alt="The 2-second SETT loading screen — first source of drop-off" loading="lazy" />
+                    <div class="scene-meta">
+                        <span class="label">Frame 0–2s · Problem 1</span>
+                        <div class="title">The “SETT” loading screen — instant churn before the player even sees the cards.</div>
+                    </div>
+                </div>
+                <div class="scene">
+                    <img src="assets/images/part1/p1-01.jpg" alt="Hook: Win your rival headline" loading="lazy" />
+                    <div class="scene-meta">
+                        <span class="label">Frame 2–4s · Hook</span>
+                        <div class="title">A single purple arrow does the entire onboarding job.</div>
+                    </div>
+                </div>
+                <div class="scene">
+                    <img src="assets/images/part1/p1-02.jpg" alt="100000 score pop-up" loading="lazy" />
+                    <div class="scene-meta">
+                        <span class="label">Frame 4–10s · Reward Loop</span>
+                        <div class="title">The 100000!! pop-up — a strong dopamine hit that drives engagement.</div>
+                    </div>
+                </div>
+                <div class="scene">
+                    <img src="assets/images/part1/p1-04.jpg" alt="Mid-game card combo" loading="lazy" />
+                    <div class="scene-meta">
+                        <span class="label">Frame 10–24s · Mid-game</span>
+                        <div class="title">No progress bar, no rival — players don’t know how close they are to winning.</div>
+                    </div>
+                </div>
+                <div class="scene">
+                    <img src="assets/images/part1/p1-06.jpg" alt="Good Game ending screen" loading="lazy" />
+                    <div class="scene-meta">
+                        <span class="label">Frame 24–40s · Outcome</span>
+                        <div class="title">“GOOD GAME!” — neutral and underwhelming after a competitive promise.</div>
+                    </div>
+                </div>
+                <div class="scene">
+                    <img src="assets/images/part1/p1-08.jpg" alt="End card with mascot" loading="lazy" />
+                    <div class="scene-meta">
+                        <span class="label">Frame 40–46s · End Card</span>
+                        <div class="title">Static Download button — no pulse, no urgency, easy to ignore.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- STRENGTHS & WEAKNESSES -->
+            <h4 style="margin-top: 36px;">Strengths &amp; weaknesses</h4>
+            <div class="swot">
+                <div class="swot-box s">
+                    <h4>Strengths</h4>
+                    <ul class="swot-list">
+                        <li><strong>High-fidelity gameplay, no mislead mechanics.</strong> The playable represents the actual core loop — anyone who clicks Download actually wants a solitaire game, significantly reducing D1 churn.</li>
+                        <li><strong>Familiar mechanics &amp; recognizable card visuals.</strong> Builds immediate trust with the target demographic and removes the learning curve.</li>
+                        <li><strong>Reward feedback loops.</strong> “100000!!” score pop-ups and coin sounds create dopamine hits that pull the user toward the end.</li>
+                        <li><strong>Game is rigged in the player’s favour.</strong> Opponent moves slowly (2–4s delay), ties go to the player, purple arrows hint where to tap next.</li>
+                        <li><strong>UX clarity.</strong> Strong contrast between gold cards and background — easy to play on any screen size.</li>
+                    </ul>
+                </div>
+                <div class="swot-box w">
+                    <h4>Weaknesses</h4>
+                    <ul class="swot-list">
+                        <li><strong>Loading bar at the start</strong> — significant drop-off and a low CR&nbsp;3sec view rate.</li>
+                        <li><strong>Tutorial hand delayed to 8s</strong> — many users assume it’s a static video and swipe away before tapping.</li>
+                        <li><strong>Headline mismatch.</strong> “Win your rival!” promises competition — the gameplay is solo solitaire with no opponent.</li>
+                        <li><strong>Static Download button.</strong> No pulse, no urgency cue — users wait for the ad to close itself.</li>
+                        <li><strong>No progress bar / no “cards remaining” counter.</strong> Users can quit early because they don’t know how close they are.</li>
+                        <li><strong>Generic “Good Game” ending.</strong> No scoreboard or victory sign — feels like a participation trophy.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- PROBLEMS DETAILED -->
+            <h4 style="margin-top: 36px;">Problems &amp; why they matter</h4>
+            <div class="problems">
+                <div class="problem">
+                    <div class="num">01</div>
+                    <h5>Loading bar at the start</h5>
+                    <p>All creatives in the suite use this loading bar — likely a technical requirement, but flagged.</p>
+                    <div class="why">In UA, users expect an instant result or a problem demonstration in the hook. Any failure at the start tanks metrics before gameplay begins.</div>
+                </div>
+                <div class="problem">
+                    <div class="num">02</div>
+                    <h5>Delayed tutorial hand (8s)</h5>
+                    <p>Currently no clear instruction except a purple arrow and a banner.</p>
+                    <div class="why">Users confuse playables with video ads. If they aren’t told to tap within 3 seconds they assume it’s non-interactive and swipe away.</div>
+                </div>
+                <div class="problem">
+                    <div class="num">03</div>
+                    <h5>Headline ↔ gameplay mismatch</h5>
+                    <p>“Win your rival!” + solo solitaire board with no visible opponent.</p>
+                    <div class="why">When the promise of competition doesn’t match reality, user trust drops — lower CTR and more expensive CPI.</div>
+                </div>
+                <div class="problem">
+                    <div class="num">04</div>
+                    <h5>Static Download button</h5>
+                    <p>Clear but doesn’t move or pulse on the end card.</p>
+                    <div class="why">After finishing the game users enter a waiting state. Without a dynamic visual cue they wait for the ad to close instead of clicking.</div>
+                </div>
+                <div class="problem">
+                    <div class="num">05</div>
+                    <h5>No progress bar / goal</h5>
+                    <p>No “cards remaining” counter or visual finish line.</p>
+                    <div class="why">A progress bar visually rewards users for moving toward the end and directly increases CR → Installs.</div>
+                </div>
+                <div class="problem">
+                    <div class="num">06</div>
+                    <h5>Neutral “Good Game” ending</h5>
+                    <p>No scoreboard, no victory sign — no proof the user beat the rival.</p>
+                    <div class="why">The hook is competition. Without the dopamine hit of beating someone, the urge to download collapses.</div>
+                </div>
+                <div class="problem">
+                    <div class="num">07</div>
+                    <h5>Possible to get stuck</h5>
+                    <p>If no flippable cards remain and the cards on the board don't match, the player has no moves left.</p>
+                    <div class="why">The player ends up just waiting with nothing to do, which makes them leave the ad without converting.</div>
+                </div>
+            </div>
+
+            <!-- UX / DESIGN CRITIQUE -->
+            <h4 style="margin-top: 36px;">UX &amp; design critique</h4>
+            <div class="problems" style="grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));">
+                <div class="problem">
+                    <h5>Crowded screen</h5>
+                    <p>Headline, logo, two CTAs and buttons all compete for attention. Excessive visual noise distracts from the core interaction — a cleaner UI focuses the user on gameplay in a 30-second window.</p>
+                </div>
+                <div class="problem">
+                    <h5>Header obscures gameplay</h5>
+                    <p>The dark background under the “Win your rival!” banner overlaps the score pop-ups and purple arrows. Visual quality looks cheap and the eye is pulled to the headline rather than the playable.</p>
+                </div>
+                <div class="problem">
+                    <h5>Persistent Play Now near cards</h5>
+                    <p>The pulsing “Play Now” overlay sits inches from the active cards. CTR may rise, but accidental store redirects frustrate users — install rate drops as they bounce out instead of converting.</p>
+                </div>
+                <div class="problem">
+                    <h5>No visible progress signal</h5>
+                    <p>No progress bar, level counter, or “cards left” indicator. Without a finish line, users can't tell how close they are — many quit two taps from victory.</p>
+                </div>
+                <div class="problem">
+                    <h5>PvP UI never shown</h5>
+                    <p>The hook promises a race, but the screen has no opponent score, avatar, or timer. Users expect a scoreboard the moment competition is sold.</p>
+                </div>
+                <div class="problem">
+                    <h5>End-card readability</h5>
+                    <p>Every word capitalised on its own line — the word <strong>FREE</strong> gets lost in the stack and never lands as the value driver it should.</p>
+                </div>
+            </div>
+
+            <!-- CONVERSION FUNNEL -->
+            <h4 style="margin-top: 36px;">Conversion funnel diagnosis</h4>
+            <div class="funnel-table">
+                <div class="ft-row head">
+                    <div>Funnel stage</div>
+                    <div>Leak severity</div>
+                    <div>Cause</div>
+                </div>
+                <div class="ft-row">
+                    <div><strong>Hook / Start</strong></div>
+                    <div><span class="lev high">High</span></div>
+                    <div>Delayed interactivity (8s tutorial delay) — losing 30–40% before first tap.</div>
+                </div>
+                <div class="ft-row">
+                    <div><strong>Gameplay</strong></div>
+                    <div><span class="lev high">High</span></div>
+                    <div>Headline promises a rival but UI lacks an opponent’s score, avatar or progress bar — no motivation to play fast.</div>
+                </div>
+                <div class="ft-row">
+                    <div><strong>UI / Interaction</strong></div>
+                    <div><span class="lev mid">Moderate</span></div>
+                    <div>“Play Now” button too close to cards. Accidental store clicks frustrate users into closing the page.</div>
+                </div>
+                <div class="ft-row">
+                    <div><strong>Outcome</strong></div>
+                    <div><span class="lev high">High</span></div>
+                    <div>Ending with neutral “Good Game” fails to confirm the win — no dopamine hit of victory, reducing the urge to download.</div>
+                </div>
+                <div class="ft-row">
+                    <div><strong>CTA</strong></div>
+                    <div><span class="lev mid">Moderate</span></div>
+                    <div>“Download” button is static and lacks an incentive (Claim Bonus / Join the Race) to push final conversion.</div>
+                </div>
+            </div>
+
+            <!-- RECOMMENDATIONS -->
+            <h4 style="margin-top: 36px;">Actionable recommendations</h4>
+            <div class="recs">
+                <div class="rec"><div class="n">1</div><p>Remove the 2-second SETT loading screen entirely. Start the ad with cards already flying onto the board to signal immediate interactivity.</p></div>
+                <div class="rec"><div class="n">2</div><p>Move the tutorial hand cursor from the 8s mark to the 2s mark. Make it clear right from the start that this is a playable, not a video.</p></div>
+                <div class="rec"><div class="n">3</div><p>Visually separate the opponent’s screen and add UI elements so PvP mechanics are immediately clear.</p></div>
+                <div class="rec"><div class="n">4</div><p>Add a “cards remaining” counter or a level progress bar.</p></div>
+                <div class="rec"><div class="n">5</div><p>Replace neutral “Good Game” with a high-energy <strong>“VICTORY!”</strong> or <strong>“RIVAL DEFEATED!”</strong></p></div>
+                <div class="rec"><div class="n">6</div><p>Add a pulse, bounce, or glow to the Download button on the end card.</p></div>
+                <div class="rec"><div class="n">7</div><p>Remove the persistent “Play Now” overlay during gameplay or move it to the top-left to prevent accidental clicks.</p></div>
+                <div class="rec"><div class="n">8</div><p>Add sound-equivalent visual feedback — card flips, sparkle trails, screen shake on combos — so silent users still feel every win.</p></div>
+            </div>
+
+            <!-- SUMMARY -->
+            <div class="verdict reveal">
+                <div class="v-card plus">
+                    <div class="symbol">+</div>
+                    <p>Real gameplay attracts high-quality solitaire fans more likely to stay active after install. Bright colours and rewarding sounds make the player feel successful.</p>
+                </div>
+                <div class="v-card minus">
+                    <div class="symbol">−</div>
+                    <p>The ad is too slow to start. The headline promises a rival but the player is alone. The neutral “Good Game” ending kills the urge to click Download.</p>
+                </div>
+                <div class="v-card eq">
+                    <div class="symbol">=</div>
+                    <p>A strong tool for finding long-term players, losing potential installs to a slow start and an unexciting end. Remove the loading screen, surface the tutorial in 2s, replace the ending with a high-dopamine victory or high-frustration loss.</p>
+                </div>
+            </div>
+        </article>
+
+        <!-- ============ KLONDIKE ADVENTURES ============ -->
+        <article class="game-block reveal">
+            <header class="game-header">
+                <div>
+                    <div class="section-eyebrow" style="margin-bottom: 10px;">Link 02</div>
+                    <h3 class="game-name">Klondike Adventures</h3>
+                    <div class="game-tags">
+                        <span class="tag">Simulation</span>
+                        <span class="tag">Tycoon / Crafting</span>
+                        <span class="tag">~5.2&nbsp;MB</span>
+                        <span class="tag">Google Ads (ExitApi)</span>
+                        <span class="tag">Event-driven</span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="split">
+                <div class="split-image">
+                    <img src="assets/images/part1/p1-07.jpg" alt="Klondike Adventures — LVL UP zone with character" loading="lazy" />
+                </div>
+                <div>
+                    <h4>Mechanic at a glance</h4>
+                    <p>The character harvests corn, trades with customers, earns currency, and triggers an upgrade. Controls are a virtual joystick (drag-to-move). Customers order 8–12 corn each. The ad cycle ends when the final upgrade triggers a finish + install prompt.</p>
+                    <h4 style="margin-top: 24px;">Distribution</h4>
+                    <dl class="spec">
+                        <dt>Time / click limit</dt><dd>Event-driven, no hard cap</dd>
+                        <dt>End trigger</dt><dd>Final upgrade complete → install</dd>
+                        <dt>Customer order</dt><dd>8–12 corn each</dd>
+                        <dt>Controls</dt><dd>Virtual joystick (drag-to-move)</dd>
+                    </dl>
+                </div>
+            </div>
+
+            <!-- SCENE BREAKDOWN -->
+            <h4 style="margin-top: 36px;">Scene breakdown</h4>
+            <div class="timeline">
+                <div class="tl-item">
+                    <div class="tl-time">0–2 sec</div>
+                    <p>Visual before the playable begins. Title screen with isometric green field and fenced farm plot. KLONDIKE logo prominent at top. Large blue <strong>“PLAY NOW”</strong> button centred below. The woman character stands near the farm entrance. Virtual joystick bottom-right with <em>“DRAG TO MOVE”</em> instruction.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-time">2–4 sec</div>
+                    <p>Playable start. The player uses the joystick to move the character across the empty dirt plot. Seeding begins — small green sprouts appear in rows behind the character as it walks across the brown soil.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-time">4–8 sec</div>
+                    <p>Planting phase. The character systematically walks the entire plot, leaving rows of seedlings. The field fills from top-left to bottom-right. Camera shifts slightly for a dynamic isometric perspective. Money counter holds at $0.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-time">8–28 sec</div>
+                    <p>Planting completes. Field mostly green seedlings. Camera zooms out — a fast-forward growth animation flips the plot from green sprouts to a full harvest of golden corn.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-time">28–32 sec</div>
+                    <p>Harvest phase. Field fully covered in mature yellow crops. NPC customers/villagers appear at the gate/market stand at the top, with corn-icon speech bubbles signalling demand.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-time">32–50 sec</div>
+                    <p>Selling phase. The character harvests crops and walks to the market stand to sell them. Dollar bills fly out, money counter rises. Multiple trips between field and stand. A blue <strong>“LVL UP”</strong> badge appears with a <strong>$400</strong> reward target.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-time">50–55 sec</div>
+                    <p>The character enters the LVL UP $400 zone — the button fills with green as it tops up with money.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-time">55+ sec</div>
+                    <p>End-card. KLONDIKE logo reappears at top centre, character stands in the green field below. A large pulsing blue <strong>“PLAY NOW”</strong> button is centred.</p>
+                </div>
+            </div>
+
+            <h4 style="margin-top: 36px;">Visual evidence</h4>
+            <div class="scene-strip">
+                <div class="scene">
+                    <img src="assets/images/part1/p1-07.jpg" alt="LVL UP tile during Klondike gameplay" loading="lazy" />
+                    <div class="scene-meta">
+                        <span class="label">Mid-Loop</span>
+                        <div class="title">The LVL UP tile — a clear motivator placed too late in the flow.</div>
+                    </div>
+                </div>
+                <div class="scene">
+                    <img src="assets/images/part1/p1-03.jpg" alt="Klondike empty grass and money state" loading="lazy" />
+                    <div class="scene-meta">
+                        <span class="label">Empty Field</span>
+                        <div class="title">Vast static green grass — visual noise that distracts from the action.</div>
+                    </div>
+                </div>
+            </div>
+
+            <h4 style="margin-top: 36px;">Strengths &amp; weaknesses</h4>
+            <div class="swot">
+                <div class="swot-box s">
+                    <h4>Strengths</h4>
+                    <ul class="swot-list">
+                        <li><strong>Core loop visualization.</strong> The full cycle — harvest, trade, earn, level up — is demonstrated end-to-end.</li>
+                        <li><strong>Motivation to finish.</strong> A clear “LVL UP” goal appears mid-ad and pulls the player to the finish.</li>
+                        <li><strong>Satisfying gameplay.</strong> Sowing seeds, harvesting crops and carrying stacks feels good to watch and play.</li>
+                        <li><strong>High testing potential.</strong> The format opens room for variations — different crops, new problems to solve.</li>
+                        <li><strong>Easy controls.</strong> The “DRAG TO MOVE” prompt and joystick make it simple to start.</li>
+                        <li><strong>Clear visuals.</strong> Bright colours and simple icons — anyone can see what’s happening.</li>
+                    </ul>
+                </div>
+                <div class="swot-box w">
+                    <h4>Weaknesses</h4>
+                    <ul class="swot-list">
+                        <li><strong>Missing goal at the start.</strong> A long stretch of sowing without a stated reason — players get bored.</li>
+                        <li><strong>Customers wait forever.</strong> No anger, no leaving — no pressure on the player.</li>
+                        <li><strong>Ambiguous resource flow.</strong> Corn placed in the centre of the table makes it unclear if all three customers are being served.</li>
+                        <li><strong>Empty green grass.</strong> Large unused background area that adds visual noise without function.</li>
+                        <li><strong>Low corn readability.</strong> Crops aren’t recognizable at a glance — harder to feel attached to the game.</li>
+                        <li><strong>No prompts in the upgrade zone.</strong> If a player has no money, the game gives no hint to “sell corn for money”.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h4 style="margin-top: 36px;">Problems &amp; why they matter</h4>
+            <div class="problems">
+                <div class="problem"><div class="num">01</div><h5>Missing goal at the start</h5><p>Players spend a long time sowing without knowing why.</p><div class="why">Without a stated reward they get bored before the loop becomes engaging.</div></div>
+                <div class="problem"><div class="num">02</div><h5>Customers never leave</h5><p>The queue is infinitely patient. No anger, no timers.</p><div class="why">Without urgency the game feels passive and less exciting.</div></div>
+                <div class="problem"><div class="num">03</div><h5>Resources placed centrally</h5><p>Hard to tell if all three customers are being served or just one.</p><div class="why">Confusing visuals lower trust and make the game feel less polished.</div></div>
+                <div class="problem"><div class="num">04</div><h5>Empty green background</h5><p>Vast static grass with no functional role.</p><div class="why">Visual noise distracts from the main action and the world feels unfinished.</div></div>
+                <div class="problem"><div class="num">05</div><h5>Unrealistic corn assets</h5><p>Crops aren’t recognizable at a glance.</p><div class="why">Harder for the audience to feel a connection to the items they’re harvesting.</div></div>
+                <div class="problem"><div class="num">06</div><h5>No prompts in upgrade zone</h5><p>If the player has no money, no hint appears.</p><div class="why">Without guidance like “Sell corn to earn money”, the user enters a waiting state and stalls.</div></div>
+            </div>
+
+            <h4 style="margin-top: 36px;">Conversion funnel diagnosis</h4>
+            <div class="funnel-table">
+                <div class="ft-row head">
+                    <div>Funnel stage</div>
+                    <div>Leak severity</div>
+                    <div>Cause</div>
+                </div>
+                <div class="ft-row">
+                    <div><strong>Hook / Start</strong></div>
+                    <div><span class="lev high">High</span></div>
+                    <div>Delayed interactivity and no clear goal — many users assume it’s a passive video.</div>
+                </div>
+                <div class="ft-row">
+                    <div><strong>Gameplay</strong></div>
+                    <div><span class="lev mid">Moderate</span></div>
+                    <div>Hidden LVL UP goal + static customers without timers. Game feels passive.</div>
+                </div>
+                <div class="ft-row">
+                    <div><strong>UI / Interaction</strong></div>
+                    <div><span class="lev mid">Moderate</span></div>
+                    <div>No guidance prompts in the upgrade zone when cash is low.</div>
+                </div>
+                <div class="ft-row">
+                    <div><strong>Outcome</strong></div>
+                    <div><span class="lev high">High</span></div>
+                    <div>Ends with a generic logo. Doesn’t show what awaits after the upgrade — no reason to install.</div>
+                </div>
+                <div class="ft-row">
+                    <div><strong>CTA</strong></div>
+                    <div><span class="lev low">Low</span></div>
+                    <div>The “Play Now” button does pulse — that part works.</div>
+                </div>
+            </div>
+
+            <h4 style="margin-top: 36px;">Actionable recommendations</h4>
+            <div class="recs">
+                <div class="rec"><div class="n">1</div><p>Fill the empty grass with environmental details (buildings, fences). Reduces visual noise and makes the world feel immersive.</p></div>
+                <div class="rec"><div class="n">2</div><p>Establish a clear goal in the first second. Start with a visible reward or goal icon so players know <em>why</em> they’re sowing.</p></div>
+                <div class="rec"><div class="n">3</div><p>Improve corn asset readability — make crops more realistic and recognizable.</p></div>
+                <div class="rec"><div class="n">4</div><p>Show the LVL UP zone and 400-currency requirement the moment customers arrive — players know exactly what they’re working toward.</p></div>
+                <div class="rec"><div class="n">5</div><p>Add clock icons / reactions / timers above customers to create urgency and challenge.</p></div>
+                <div class="rec"><div class="n">6</div><p>Implement guidance prompts like “Sell corn for money!” when a player enters the upgrade zone without enough cash.</p></div>
+                <div class="rec"><div class="n">7</div><p>Replace the generic logo ending with a victory screen or preview of the upgraded farm.</p></div>
+            </div>
+
+            <div class="verdict reveal">
+                <div class="v-card plus">
+                    <div class="symbol">+</div>
+                    <p>Demonstrates the full core loop — sowing, harvesting, trading, upgrading. The mid-ad LVL UP goal pulls players to the end.</p>
+                </div>
+                <div class="v-card minus">
+                    <div class="symbol">−</div>
+                    <p>No clear goal in the first seconds. Customers wait without urgency. No prompts in the upgrade zone. Empty grass and unrealistic corn make the game feel unfinished.</p>
+                </div>
+                <div class="v-card eq">
+                    <div class="symbol">=</div>
+                    <p>Strong tool for long-term players, losing installs to a slow start and unclear mid-game direction. Surface the goal in second one, show the upgrade target, add urgency clocks and a previewed reward to convert passive viewers into installers.</p>
+                </div>
+            </div>
+        </article>
+    </div>
+</section>
+
+<!-- ====================================================== -->
+<!-- ============ PART 2A: STRATEGY & RATIONALE  ========== -->
+<!-- ====================================================== -->
+<section id="strategy">
+    <div class="container">
+        <div class="section-head reveal">
+            <div class="section-eyebrow">Part 02 &nbsp;·&nbsp; Strategy</div>
+            <h2>Concept Statement.<br />The Thinking.</h2>
+            <p class="lead">
+                The strategy is built on a deep audience analysis of the projects (Color Block Jam and Royal Match), identifying two primary high-value segments: <em>Perfectionists (OCD Sorters)</em> and <em>Silver Gamers&nbsp;55+</em>. Their main goal is a happy-brain reward (dopamine) by turning a big mess into a perfect, organised system. We place our hero in a messy, chaotic level and show how the player overcomes that chaos by sorting blocks.
+            </p>
+        </div>
+
+        <div class="split reveal delay-1">
+            <div class="split-image">
+                <img src="assets/images/doc1/d1-02.jpg" alt="Yellow Buddy under the descending Monster Mouth — high-stakes hook" loading="lazy" />
+            </div>
+            <div>
+                <h4>Royal Match strategy: rescue hook</h4>
+                <p>I used the Royal Match strategy for the rescue hook and start with a high-stakes situation where a cute character is trapped under falling spikes — triggering the user’s empathy and rescue instinct. This emotional connection makes people stop scrolling and feel like they <em>must</em> help the character immediately.</p>
+                <h4 style="margin-top: 24px;">Lowering cognitive load</h4>
+                <p>After the scary start, we quickly lower the “brain work” (cognitive load). Simple hints and easy puzzles show the user that the game is actually relaxing and fun. By making the first few moves very easy, we demonstrate the game isn’t stressful.</p>
+            </div>
+        </div>
+
+        <h3 style="margin-top: 44px;">Royal Match Adaptation Rationale</h3>
+        <div class="phases reveal delay-2">
+            <div class="phase">
+                <div class="ph-num">Adaptation 01</div>
+                <h5>Rescue Hook</h5>
+                <p>Just as Royal Match puts King Robert in danger, we place our Yellow Buddy under a descending spike platform / Monster Mouth. This triggers a rescue instinct and empathy in the player — forcing them to process the danger immediately. Cute scared character appeals directly to the <strong>Silver Gamers&nbsp;55+</strong> demographic, who are highly responsive to empathy-based marketing.</p>
+            </div>
+            <div class="phase">
+                <div class="ph-num">Adaptation 02</div>
+                <h5>Cold → Warm Arc</h5>
+                <p>Starting with the trap and moving toward victory, the environment shifts from a dark, “cold” purple temple to a warm, golden city — providing a physical sense of relief and dopamine once the task is finished.</p>
+            </div>
+            <div class="phase">
+                <div class="ph-num">Adaptation 03</div>
+                <h5>Setting Reskin</h5>
+                <p>We moved from a medieval castle to a <strong>mystical ancient temple</strong>. This keeps the high-stakes atmosphere of the original reference while letting vibrant neon block colours pop against the dark background — making the puzzle easier to see for the <strong>Silver Gamers&nbsp;55+</strong> demographic.</p>
+            </div>
+        </div>
+
+        <div class="split reveal" style="margin-top: 44px;">
+            <div>
+                <h3>Core mechanic highlight</h3>
+                <p>The character — <strong>Yellow Buddy</strong> — is a strategic marketing asset inspired by previous Color Block Jam ad creatives. He isn’t a character found in the actual game. The core mechanic of sorting blocks into matching side gates was chosen because it perfectly aligns with the goal of turning disorder into a safe, organised path. The grid features a vertical stack of <strong>8 layers</strong> of LEGO-style blocks in <strong>4 primary colours</strong>. By clearing these layers, the player directly facilitates the character’s escape.</p>
+                <p>I highlighted the <strong>2-level drop</strong> (adapted from Royal Match) to provide the player with a micro-win and immediate sensory feedback. This journey from chaos to order directly rewards the psychological needs of our target audience.</p>
+            </div>
+            <div class="split-image">
+                <img src="assets/images/doc1/d1-14.jpg" alt="Yellow Buddy 3D render — the strategic marketing character" loading="lazy" />
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ====================================================== -->
+<!-- ============ PART 2B: DESIGN DOCUMENT  =============== -->
+<!-- ====================================================== -->
+<section id="design">
+    <div class="container">
+        <div class="section-head reveal">
+            <div class="section-eyebrow">Part 02 &nbsp;·&nbsp; Design Document</div>
+            <h2>Color Block Jam.<br />Playable Ad Design.</h2>
+            <p class="lead">
+                The design is based on the proven Royal Match “Rescue” playable ad structure, adapted to the unique mechanics and aesthetic of Color Block Jam. <strong>Goal:</strong> the user must clear coloured blocks to stop the character from being crushed by a descending threat.
+            </p>
+        </div>
+
+        <!-- BIG HERO IMAGE -->
+        <div class="reveal" style="margin-bottom: 60px;">
+            <div class="split-image" style="aspect-ratio: 16/9;">
+                <img src="assets/images/doc1/d1-01.jpg" alt="Color Block Jam — full gameplay scene with arrows" loading="eager" />
+            </div>
+        </div>
+
+        <!-- 5 PHASE BREAKDOWN -->
+        <h3>Five-phase ad structure</h3>
+        <p class="lead" style="margin-top: 0; max-width: 70ch;">A structural-functional breakdown of the Royal Match playable, mapped phase by phase.</p>
+        <div class="phases reveal delay-1" style="margin-top: 40px;">
+            <div class="phase">
+                <div class="ph-num">Phase 01</div>
+                <h5>The Hook (Intro)</h5>
+                <p><strong>Visual stressor</strong> — high-contrast character in a problematic state.<br /><strong>Loss aversion</strong> — traps positioned directly above the character’s head.<br /><strong>Simplification</strong> — minimalist UI with only 1–2 interactive objects visible.</p>
+            </div>
+            <div class="phase">
+                <div class="ph-num">Phase 02</div>
+                <h5>Onboarding</h5>
+                <p><strong>Pointer gesture</strong> — pulsing 2D/3D hand mimicking a swipe or tap. The user knows exactly where to touch within 1 second.<br /><strong>Highlight</strong> — visual emphasis on the solutions element (the tool the user needs).</p>
+            </div>
+            <div class="phase">
+                <div class="ph-num">Phase 03</div>
+                <h5>Core Loop</h5>
+                <p><strong>Mechanical logic</strong> — removing pins / sliding blocks to negate the trap. Satisfies the problem-solving instinct and creates micro-wins.<br /><strong>Immediate feedback</strong> — dust particles, screen shake.<br /><strong>“Fail” logic</strong> — designed scenarios where the user might make a mistake (frustration marketing).</p>
+            </div>
+            <div class="phase">
+                <div class="ph-num">Phase 04</div>
+                <h5>Escape &amp; Path Transition</h5>
+                <p><strong>Visible path preview</strong> — a glimpse of the new safe location. The user wants to know what happens after the danger zone.<br /><strong>Pacing buffer</strong> — a 1–2s delay where no interaction is required while the character moves. Prevents cognitive fatigue.</p>
+            </div>
+            <div class="phase">
+                <div class="ph-num">Phase 05</div>
+                <h5>The End Card (CTA)</h5>
+                <p><strong>Positive validation</strong> — large stylized “Well Done!” overlay.<br /><strong>Character victory pose</strong> — resolves the tension created in the Hook.<br /><strong>Engagement hook</strong> — “Choose next level!” prepares the user for transition to more content.</p>
+            </div>
+        </div>
+
+        <!-- ROYAL MATCH REFERENCE GALLERY -->
+        <h3 style="margin-top: 36px;">Royal Match — visual reference</h3>
+        <p class="lead" style="margin-top: 0; max-width: 70ch;">The original five-phase structure that informed the Color Block Jam adaptation.</p>
+        <div class="scene-strip reveal delay-1">
+            <div class="scene"><img src="assets/images/doc1/d1-09.jpg" alt="Royal Match hook — king under spike walls" loading="lazy" /><div class="scene-meta"><span class="label">Phase 01 · Hook</span><div class="title">High-stakes setup with traps directly above the character.</div></div></div>
+            <div class="scene"><img src="assets/images/doc1/d1-10.jpg" alt="Royal Match onboarding pointer" loading="lazy" /><div class="scene-meta"><span class="label">Phase 02 · Onboarding</span><div class="title">A pulsing hand cursor showing where to touch.</div></div></div>
+            <div class="scene"><img src="assets/images/doc1/d1-07.jpg" alt="Royal Match core loop with shattering blocks" loading="lazy" /><div class="scene-meta"><span class="label">Phase 03 · Core Loop</span><div class="title">Sensory rewards — particles, debris, screen shake.</div></div></div>
+            <div class="scene"><img src="assets/images/doc1/d1-12.jpg" alt="Royal Match panic state with red walls" loading="lazy" /><div class="scene-meta"><span class="label">Phase 03 · Stress Event</span><div class="title">Red vignette + earthquake intensifies the rescue urgency.</div></div></div>
+            <div class="scene"><img src="assets/images/doc1/d1-11.jpg" alt="Royal Match falling animation" loading="lazy" /><div class="scene-meta"><span class="label">Phase 04 · The Drop</span><div class="title">Character plummets two levels — a high-impact micro-win.</div></div></div>
+            <div class="scene"><img src="assets/images/doc1/d1-13.jpg" alt="Royal Match safe ground" loading="lazy" /><div class="scene-meta"><span class="label">Phase 04 · Escape</span><div class="title">A glimpse of the safe zone resolves the danger.</div></div></div>
+            <div class="scene"><img src="assets/images/doc1/d1-15.jpg" alt="Royal Match well done overlay" loading="lazy" /><div class="scene-meta"><span class="label">Phase 05 · Victory</span><div class="title">Stylized “Well Done!” overlay with confetti VFX.</div></div></div>
+            <div class="scene"><img src="assets/images/doc1/d1-08.jpg" alt="Royal Match choose next level" loading="lazy" /><div class="scene-meta"><span class="label">Phase 05 · CTA</span><div class="title">“Choose next level!” engagement hook.</div></div></div>
+        </div>
+
+        <!-- VISUAL GAME DESIGN -->
+        <h3 style="margin-top: 36px;">Visual game design</h3>
+        <div class="split reveal" style="margin-top: 30px;">
+            <div>
+                <h4>Setting</h4>
+                <p>The scene is set in a <strong>Mystical Ancient Temple</strong> at night. It feels magical and slightly dangerous. We use deep purples for the sky, glowing cosmic mushrooms, and ancient stone pillars with carved animal totems.</p>
+                <h4>Contrast</h4>
+                <p>The background is dark and “cold” (purples, blues), which makes the bright colours of the game blocks pop out — focusing attention on the gameplay area.</p>
+                <h4>The Story</h4>
+                <p>Our main hero is trapped at the top of a collapsing ancient tower. To survive, he must descend through 8 layers of magical blocks to reach the safe underground world. The danger is crushing him from above and closing in from the sides.</p>
+            </div>
+            <div class="split-image">
+                <img src="assets/images/doc1/d1-02.jpg" alt="Hero trapped under Monster Mouth" loading="lazy" />
+            </div>
+        </div>
+
+        <div class="split reveal" style="margin-top: 32px;">
+            <div class="split-image">
+                <img src="assets/images/doc1/d1-06.jpg" alt="Game Over state — desaturated temple" loading="lazy" />
+            </div>
+            <div>
+                <h4>The Danger</h4>
+                <p>The <strong>Monster Mouth</strong> is slowly descending from the top of the screen. The walls of the temple vibrate and close in slightly, creating a claustrophobic feeling that forces the player to act fast. When the threat moves closer or a timer reaches a milestone, the entire screen shakes violently — mimicking an earthquake and signalling that time is running out.</p>
+                <h4>The Hero’s Stress</h4>
+                <p>As the danger intensifies or the earthquake happens, our yellow character physically turns red. This is a clear indicator of high stress / panic, making the player want to save him.</p>
+            </div>
+        </div>
+
+        <div class="split reveal" style="margin-top: 32px;">
+            <div>
+                <h4>Core Gameplay</h4>
+                <p>Below the hero are 8 distinct layers of colourful LEGO-style blocks. On the left and right sides of the temple walls, there are gates (slots) of specific colours (red gate, blue gate). The player must drag blocks from the centre into the corresponding side gate to clear the path — for example, drag a red block into the red gate to make it disappear.</p>
+                <p>As soon as the space directly beneath the character is cleared, the character plummets <strong>2 levels at once</strong> (Royal Match reference). A 1–2s interaction lock during the drop. The character’s expression briefly changes from panic to relief during the fall, then back to panic as the ceiling continues to fall.</p>
+                <p>At the very bottom (below the 8th level) there is a calm, golden, sun-drenched ancient city. Once the final block is cleared, the character falls into the safe zone, the ceiling crashes down above him (but he is safe), and a packshot with CTA appears.</p>
+            </div>
+            <div class="split-image">
+                <img src="assets/images/doc1/d1-16.jpg" alt="Color Block Jam — golden underground city victory state" loading="lazy" />
+            </div>
+        </div>
+
+        <!-- SOUND DESIGN -->
+        <div class="panel reveal" style="margin-top: 44px;">
+            <div class="section-eyebrow" style="margin-bottom: 16px;">Sound Design &amp; Audio</div>
+            <div class="phases" style="margin-top: 0;">
+                <div class="phase">
+                    <div class="ph-num">SFX</div>
+                    <h5>Match</h5>
+                    <p>Light haptic “tick” + high-pitched LEGO click on every successful clear.</p>
+                </div>
+                <div class="phase">
+                    <div class="ph-num">SFX</div>
+                    <h5>Earthquake</h5>
+                    <p>Heavy haptic vibration + low-frequency rumbling synced with the screen shake.</p>
+                </div>
+                <div class="phase">
+                    <div class="ph-num">SFX</div>
+                    <h5>Success</h5>
+                    <p>Bright “ding” sound + confetti VFX explosion at the moment of victory.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- TECHNICAL FLOW -->
+        <h3 style="margin-top: 36px;">Playable flow — technical &amp; visual</h3>
+        <p class="lead" style="margin-top: 0; max-width: 70ch;">Phase-by-phase technical specification for the developer team — what’s on screen, what VFX trigger, and what logic runs underneath.</p>
+
+        <div class="flow reveal delay-1">
+            <div class="flow-row head">
+                <div>Phase / State</div>
+                <div>Creative Assets &amp; VFX</div>
+                <div>Technical Logic</div>
+                <div>Reference</div>
+            </div>
+            <div class="flow-row">
+                <div class="phase-cell">Initial Screen / Hook</div>
+                <div>Hero: Yellow block buddy, cute but really scared. Danger: Massive Monster Mouth portal open at the top. VFX: subtle screen vibration.</div>
+                <div>Set inactivity timer for 3 seconds. If no keystrokes during that time, select the first red block with the pointer and move the cursor to it.</div>
+                <div><img src="assets/images/doc1/d1-02.jpg" alt="Hook reference" loading="lazy" style="border-radius: 8px;" /></div>
+            </div>
+            <div class="flow-row">
+                <div class="phase-cell">Active Gameplay</div>
+                <div>Grid: 8 layers of LEGO-style blocks. Gates: glowing colour-coded slots on the left/right walls. VFX: neon flow arrows showing the path.</div>
+                <div>Match mechanic — blocks can only be dragged into gates of the same colour. The drop — when a layer is cleared, hero falls down 2 levels instantly (Royal Match reference).</div>
+                <div><img src="assets/images/doc1/d1-01.jpg" alt="Gameplay reference" loading="lazy" style="border-radius: 8px;" /></div>
+            </div>
+            <div class="flow-row">
+                <div class="phase-cell">Stress Event</div>
+                <div>Hero: gradually shifts from yellow to deep red (stressed). VFX: earthquake (high-intensity screen shake). UI: red vignetting on the screen edges.</div>
+                <div>Trigger “earthquake” every 5 seconds. Speed up the ceiling’s descent animation.</div>
+                <div><img src="assets/images/doc1/d1-12.jpg" alt="Stress event reference" loading="lazy" style="border-radius: 8px;" /></div>
+            </div>
+            <div class="flow-row">
+                <div class="phase-cell">Failure State</div>
+                <div>Visual: character is crushed. Colour: grayscale / desaturated background. UI: large “SAVE HIM” or “RETRY” button.</div>
+                <div>Disable block interaction. Show the final CTA leading to the store.</div>
+                <div><img src="assets/images/doc1/d1-06.jpg" alt="Game over reference" loading="lazy" style="border-radius: 8px;" /></div>
+            </div>
+            <div class="flow-row">
+                <div class="phase-cell">Success State</div>
+                <div>Visual: a magical underground city in warm hues. Hero: happy jumping animation, eyes glowing. VFX: confetti and stylized “Well Done!” overlay.</div>
+                <div>Character lands on level 0. Danger assets are far above.</div>
+                <div><img src="assets/images/doc1/d1-15.jpg" alt="Success state reference" loading="lazy" style="border-radius: 8px;" /></div>
+            </div>
+            <div class="flow-row">
+                <div class="phase-cell">CTA Screen</div>
+                <div>Background: golden sun-drenched ancient city. Hero centred, looking at the user — yellow again, happy, waving. UI: “CHOOSE NEXT LEVEL!” in a bouncy 3D bubbly font matching the logo.</div>
+                <div>Any interaction (button or background) triggers redirect to App Store / Google Play.</div>
+                <div><img src="assets/images/doc1/d1-04.jpg" alt="CTA reference" loading="lazy" style="border-radius: 8px;" /></div>
+            </div>
+        </div>
+
+        <!-- TECHNICAL INPUT RULES -->
+        <h3 style="margin-top: 36px;">Technical input &amp; behavioral rules</h3>
+        <p class="lead" style="margin-top: 0; max-width: 70ch;">Every possible user action and the corresponding game response — for the developer team.</p>
+
+        <div class="rules reveal delay-1">
+            <div class="head">Input Action</div>
+            <div class="head">Game Response</div>
+            <div class="input">Match Color — drag block into matching colour side-gate</div>
+            <div><strong>Success</strong> — block slides off the playing field, sound effect plays, block disappears.</div>
+            <div class="input">Mismatch Color — drag block toward a non-matching gate</div>
+            <div><strong>Rejected</strong> — gate flashes red, block snaps back to its original slot.</div>
+            <div class="input">Directional Error — dragging a block away from gates</div>
+            <div><strong>Rejected</strong> — block confined by the grid boundaries and remains stationary.</div>
+            <div class="input">Partial Row Clearing</div>
+            <div>If only one block is removed, the hero remains in his current position.</div>
+            <div class="input">Full Row Clearance</div>
+            <div>When the space directly beneath is clear, the hero instantly drops 2 levels down.</div>
+            <div class="input">Path Transition</div>
+            <div><strong>Auto-scroll</strong> — the camera follows the hero’s descent, revealing the next layers of the tower.</div>
+            <div class="input">Mid-animation Input</div>
+            <div><strong>Interaction lock</strong> — all touch inputs temporarily disabled while the hero is in his falling animation.</div>
+            <div class="input">Non-puzzle Tapping</div>
+            <div><strong>Ambient VFX</strong> — clicking columns or background does nothing gameplay-wise.</div>
+            <div class="input">Delay (during the game)</div>
+            <div>If no commands within 3 seconds during gameplay — wait until the game is over and the “Fail” button appears, then proceed to the CTA.</div>
+            <div class="input">Final Redirect</div>
+            <div>Any interaction on the CTA screen (buttons or background) calls the redirect function to App Store / Google Play.</div>
+        </div>
+
+        <!-- CORE LOOP IMPLEMENTATION -->
+        <div class="panel reveal" style="margin-top: 44px;">
+            <div class="section-eyebrow" style="margin-bottom: 16px;">Core Loop Implementation</div>
+            <h3 style="margin-top: 0;">Strategic narrative</h3>
+            <p>The ad utilizes a <strong>rescue narrative hook</strong> to trigger the user’s empathy and protective instincts. The character is positioned in a high-stakes scenario at the top of a collapsing ancient tower. To reach safety, the user must navigate the character through obstacles while a lethal threat — a descending spike platform — closes in from above.</p>
+
+            <h4 style="margin-top: 32px;">Asset configuration</h4>
+            <ul style="padding-left: 22px;">
+                <li><strong>Grid structure</strong> — vertical stack of <strong>8 distinct layers</strong> of LEGO-style blocks.</li>
+                <li><strong>Initial tutorial hint</strong> (pointer gesture) appears only at the very beginning of the playable.</li>
+                <li>The shaft is long, but the viewport only displays a specific window of the board at any given time. The grid is structured to handle varying block widths and a character footprint of <strong>2 cells</strong>. To allow the character to descend, the user must clear a full 2-cell opening directly beneath the character.</li>
+                <li><strong>Color palette</strong> — 4 primary colours (Red, Blue, Green, Purple) to facilitate the sorting puzzle.</li>
+                <li>The hero (Yellow Buddy) starts at the top (Level&nbsp;8). Blocks are arranged to require at least one guided move at the beginning to initiate the descent.</li>
+                <li>The grid contains both 2-cell and 3-cell blocks. 2-cell blocks are easier to clear; 3-cell blocks are strategically placed to occupy more of the row and force the user into a specific move order.</li>
+                <li>Static exit gates on the shaft walls require a colour-based match. Blocks must be moved horizontally toward these side doors — successfully dragging a block into a matching door causes it to exit and disappear.</li>
+                <li><strong>Success</strong> — reaching the safe exit platform at the bottom triggers the success state. Hero shown in happy victory pose (jumping animation, eyes glowing) within a golden sun-drenched underground city. The final CTA screen includes “Choose next level!”</li>
+            </ul>
+        </div>
+
+        <!-- ASSET REQUIREMENTS -->
+        <h3 style="margin-top: 36px;">Asset requirements</h3>
+        <p class="lead" style="margin-top: 0; max-width: 70ch;">Complete production checklist — environment, gameplay, character, VFX, audio and branding.</p>
+
+        <div class="assets reveal delay-1">
+            <div class="asset-group">
+                <h5>Environment</h5>
+                <ul>
+                    <li>Ancient temple background</li>
+                    <li>Pillars and carved animal totems on the pillars</li>
+                    <li>Underground golden city background — warm sun-drenched civilization for the success state and final CTA</li>
+                    <li>Descent shaft — primary 6-column vertical structure housing the puzzle grid</li>
+                    <li>Decorative totems — stone-carved animal figures that glow during interactions</li>
+                    <li>Shaft / tunnel background</li>
+                    <li>Background layer — night setting with deep purple skies and glowing cosmic mushrooms</li>
+                    <li>Spike platform — heavy stone hazard with spikes that descends from above</li>
+                    <li>Bottom safe exit platform — final goal that triggers the transition to success</li>
+                </ul>
+            </div>
+            <div class="asset-group">
+                <h5>Gameplay</h5>
+                <ul>
+                    <li>6-column shaft grid</li>
+                    <li>2-cell block variants — movable bricks in 4 colours (Red, Blue, Green, Purple) with LEGO-style textures</li>
+                    <li>3-cell block variants — larger obstacle blocks in the same 4 colours</li>
+                    <li>Shape variations — unique silhouettes for each colour set, ensuring block + door readability</li>
+                    <li>4 matching side door types — static exits accepting blocks based on matching colour and shape</li>
+                    <li>Left and right door versions — mirrored door assets</li>
+                    <li>Character drop opening visuals — visual indicators for the 2-cell gap required for the hero to plummet</li>
+                    <li>Platform / Danger assets / Monster Mouth</li>
+                    <li>Tutorial hand — pointer gesture</li>
+                    <li>Neon flow arrows</li>
+                    <li>CTA Level Buttons</li>
+                    <li>Styled text for “CHOOSE NEXT LEVEL!”, “Well Done!”, “GAME OVER / SAVE HIM”</li>
+                </ul>
+            </div>
+            <div class="asset-group">
+                <h5>Character (Yellow Buddy)</h5>
+                <ul>
+                    <li>Main character — 2-cell wide yellow block-shaped actor with expressive eyes</li>
+                    <li>Worried animation — ambient shaking, looking upward at the threat</li>
+                    <li>Panic animation — character physically turns from yellow to deep red during earthquake events</li>
+                    <li>Falling animation — rapid vertical plummet triggered by a 2-cell opening</li>
+                    <li>Landing animation — expression while landing on the next layer</li>
+                    <li>Happy animation — jumping animation with glowing eyes for the final victory state</li>
+                    <li>Failure silhouette for the Game Over screen</li>
+                </ul>
+            </div>
+            <div class="asset-group">
+                <h5>Visual Effects (VFX)</h5>
+                <ul>
+                    <li>Earthquake effect</li>
+                    <li>Red pulse vignette</li>
+                    <li>Match feedback — triggered when a block is successfully cleared</li>
+                    <li>Success confetti — for the final CTA and victory state</li>
+                    <li>Landing dust — clouds triggered at the character’s feet upon falling onto a new level</li>
+                </ul>
+            </div>
+            <div class="asset-group">
+                <h5>Audio</h5>
+                <ul>
+                    <li><strong>BGM Ambient</strong> — mysterious ancient temple theme for the start</li>
+                    <li><strong>BGM Stress</strong> — accelerated rhythm when the earthquake starts or the hero turns red</li>
+                    <li><strong>Match SFX</strong> — high-pitched LEGO-style click / pop when a block enters a gate</li>
+                    <li><strong>Movement SFX</strong> — sliding stone or plastic friction sound when blocks are dragged</li>
+                    <li><strong>The Drop SFX</strong> — “Whoosh” air sound during the fall, followed by a heavy “Thud” upon landing</li>
+                    <li><strong>Earthquake SFX</strong> — low-frequency rumbling synced with the screen shake</li>
+                    <li><strong>UI SFX</strong> — bright “Ding” for success states, low “Buzz” for incorrect matches (Fail Logic)</li>
+                </ul>
+            </div>
+            <div class="asset-group">
+                <h5>Logo &amp; Branding</h5>
+                <ul>
+                    <li>Color Block Jam Primary Logo — high-resolution 3D bubbly logo positioned top-left or centred on the CTA screen</li>
+                    <li>Packshot Logo — small, simplified version of the logo for the final “Success” city scene</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- FAIL LOGIC -->
+        <div class="panel reveal" style="margin-top: 80px; border-color: rgba(255, 76, 99, .25); background: linear-gradient(160deg, rgba(255, 76, 99, .06), transparent);">
+            <div class="section-eyebrow" style="margin-bottom: 16px; color: #ff5570; border-color: rgba(255, 85, 112, .35); background: rgba(255, 85, 112, .06);">Fail Logic Interaction</div>
+            <p>If a user tries to move a block into the wrong colour gate, <strong>the gate vibrates and flashes red</strong>. If the user fails to clear the blocks in time, the <strong>Game Over visual state</strong> is triggered — character crushed by the threat from above. The background environment transitions to grayscale and a desaturated colour palette to emphasize loss. All block interactions are disabled once the character is in the fail state. A large UI overlay appears featuring high-contrast buttons labelled <strong>“SAVE HIM”</strong> or <strong>“RETRY”</strong>.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ====================================================== -->
+<!-- ============ PART 3: AI / LLM USAGE  ================= -->
+<!-- ====================================================== -->
+<section id="ai">
+    <div class="container">
+        <div class="section-head reveal">
+            <div class="section-eyebrow">Part 03 &nbsp;·&nbsp; Workflow</div>
+            <h2>Use of AI<br />and LLMs.</h2>
+            <p class="lead">
+                For this project, I utilized a combination of AI tools — <strong>Claude</strong>, <strong>Nano Banana</strong>, and <strong>Gemini</strong>. My approach was highly collaborative: I formulated all core ideas and provided iterative edits, using the AI primarily as a structural assistant to organize my thinking — across analysis, verification, asset management and visual prototyping.
+            </p>
+        </div>
+
+        <div class="ai-tools reveal delay-1">
+            <div class="ai-tool"><h5>Claude</h5><p>Code &amp; structural analysis</p></div>
+            <div class="ai-tool"><h5>Nano Banana</h5><p>Visual generation</p></div>
+            <div class="ai-tool"><h5>Gemini</h5><p>Verification &amp; refinement</p></div>
+        </div>
+
+        <div class="ai-tasks reveal delay-2">
+            <div class="ai-task">
+                <h5>Task 01 — Analysis &amp; Organization</h5>
+                <ul>
+                    <li><strong>Code Analysis.</strong> I used Claude to review the provided playable code. This helped me identify key technical parameters and better understand how the game functions.</li>
+                    <li><strong>Structuring Information.</strong> AI helped me organize complex data into clear tables.</li>
+                    <li><strong>Verification.</strong> I used these tools to verify my hypotheses and ensure my logic was sound.</li>
+                    <li><strong>Communication.</strong> I used AI to refine my writing, making my thoughts easier to understand for third parties.</li>
+                </ul>
+            </div>
+            <div class="ai-task">
+                <h5>Task 02 — Creative Development &amp; Visuals</h5>
+                <ul>
+                    <li><strong>Asset Management.</strong> I used AI to ensure no required assets were missed. It helped me list and describe the functional needs for every action within the creative.</li>
+                    <li><strong>Visual Prototyping.</strong> All visual references for this task were created using AI generation tools. These images were designed to help designers and developers quickly visualize the intended style and mechanics — reducing the chance of mid-production misunderstandings.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="panel reveal delay-3" style="margin-top: 44px;">
+            <div class="section-eyebrow" style="margin-bottom: 16px;">General</div>
+            <p>I used AI as a <strong>structural partner</strong>. I provided my own interpretations and drafts, then asked the LLM to help organise them into a professional format. I remained the primary editor — manually correcting the output to ensure accuracy.</p>
+            <p>It is important to note that AI can occasionally overlook key creative elements or misinterpret artistic intent during analysis. Because of this, I did not rely on AI results 100%. Instead, I provided my own interpretations of the creative material and used the AI specifically to help structure and systematise that information.</p>
+        </div>
+    </div>
+</section>
+
+<!-- ====================================================== -->
+<!-- ============ DOCS DOWNLOAD  ========================== -->
+<!-- ====================================================== -->
+<section id="docs">
+    <div class="container">
+        <div class="section-head reveal">
+            <div class="section-eyebrow">Originals</div>
+            <h2>Read The<br />Source Documents.</h2>
+            <p class="lead">Each document is available as a browser-friendly PDF — the original DOCX files live in a shared Google Drive folder.</p>
+        </div>
+
+        <div class="docs-grid reveal delay-1">
+            <div class="doc-card">
+                <div class="doc-num">Document 01</div>
+                <h5>Analysis &amp; Critique</h5>
+                <p>Tiki Solitaire + Klondike Adventures — full structural-functional teardown.</p>
+                <div class="doc-links">
+                    <a href="docs/pdf/part1-analysis-critique.pdf" target="_blank" rel="noopener">PDF</a>
+                    <a href="https://drive.google.com/drive/folders/1lQ0nAHhmmgsb1oMs2arUfQhP_fFzOcTJ?usp=sharing" target="_blank" rel="noopener">DOCX</a>
+                </div>
+            </div>
+            <div class="doc-card">
+                <div class="doc-num">Document 02</div>
+                <h5>Strategy &amp; Rationale</h5>
+                <p>The thinking behind the Color Block Jam concept — audience, hook, narrative arc.</p>
+                <div class="doc-links">
+                    <a href="docs/pdf/part2-strategy-rationale.pdf" target="_blank" rel="noopener">PDF</a>
+                    <a href="https://drive.google.com/drive/folders/1lQ0nAHhmmgsb1oMs2arUfQhP_fFzOcTJ?usp=sharing" target="_blank" rel="noopener">DOCX</a>
+                </div>
+            </div>
+            <div class="doc-card">
+                <div class="doc-num">Document 03</div>
+                <h5>Design Document</h5>
+                <p>Full playable spec — flow, VFX, fail / success logic, technical rules, asset checklist.</p>
+                <div class="doc-links">
+                    <a href="docs/pdf/part2-design-document.pdf" target="_blank" rel="noopener">PDF</a>
+                    <a href="https://drive.google.com/drive/folders/1lQ0nAHhmmgsb1oMs2arUfQhP_fFzOcTJ?usp=sharing" target="_blank" rel="noopener">DOCX</a>
+                </div>
+            </div>
+            <div class="doc-card">
+                <div class="doc-num">Document 04</div>
+                <h5>Use of AI / LLMs</h5>
+                <p>Tools and workflow used to deliver the analysis and the concept.</p>
+                <div class="doc-links">
+                    <a href="docs/pdf/part3-ai-llm-usage.pdf" target="_blank" rel="noopener">PDF</a>
+                    <a href="https://drive.google.com/drive/folders/1lQ0nAHhmmgsb1oMs2arUfQhP_fFzOcTJ?usp=sharing" target="_blank" rel="noopener">DOCX</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+    <div class="container">
+        <div class="foot-grid">
+            <div>
+                <div class="foot-title">Choose Next Level.</div>
+                <p class="foot-sub">Submitted as a Creative Producer home task. From a chaotic temple to a golden city — the ad brings users home from chaos to order in 30 seconds.</p>
+            </div>
+            <div>
+                <div class="section-eyebrow" style="margin-bottom: 16px;">Sections</div>
+                <div class="foot-links">
+                    <a href="#part1">Analytics</a>
+                    <a href="#strategy">Strategy</a>
+                    <a href="#design">Design</a>
+                    <a href="#ai">AI / LLM</a>
+                    <a href="#docs">Docs</a>
+                </div>
+            </div>
+        </div>
+        <div class="foot-bottom">
+            <div>© Angela Grigoryan · Creative Producer</div>
+        </div>
+    </div>
+</footer>
+
+<!-- GSAP -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
